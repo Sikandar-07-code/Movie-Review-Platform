@@ -30,7 +30,7 @@ Database: MongoDB (Mongoose ODM)
 
 📦 Setup & Installation
 1️⃣ Clone the repo
-git clone https://github.com/your-username/movie-review-platform.git
+git clone https://github.com/Sikandar-07-code/Movie-Review-Platform
 cd movie-review-platform
 
 2️⃣ Install dependencies
